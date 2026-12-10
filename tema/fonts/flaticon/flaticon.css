@@ -1,0 +1,64 @@
+	/*
+  	Flaticon icon font: Flaticon
+  	Creation date: 08/03/2021 13:24
+  	*/
+
+@font-face {
+  font-family: "Flaticon";
+  src: url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.eot");
+  src: url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.eot") format("embedded-opentype"),
+       url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.woff2") format("woff2"),
+       url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.woff") format("woff"),
+       url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.ttf") format("truetype"),
+       url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.svg") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+  @font-face {
+    font-family: "Flaticon";
+    src: url("/web/20240915221229im_/https:/gastrobaklava.com/tema/fonts/flaticon/Flaticon.svg") format("svg");
+  }
+}
+
+[class^="flaticon-"]:before, [class*=" flaticon-"]:before,
+[class^="flaticon-"]:after, [class*=" flaticon-"]:after {   
+  font-family: Flaticon;
+  font-style: normal;
+}
+
+.flaticon-vegetable:before { content: "\f100"; }
+.flaticon-fruit:before { content: "\f101"; }
+.flaticon-groceries:before { content: "\f102"; }
+.flaticon-bread:before { content: "\f103"; }
+.flaticon-fast-food:before { content: "\f104"; }
+.flaticon-fish:before { content: "\f105"; }
+.flaticon-barbecue:before { content: "\f106"; }
+.flaticon-crab:before { content: "\f107"; }
+.flaticon-salad:before { content: "\f108"; }
+.flaticon-dried-fruit:before { content: "\f109"; }
+.flaticon-wheat-sack:before { content: "\f10a"; }
+.flaticon-beverage:before { content: "\f10b"; }
+.flaticon-cheers:before { content: "\f10c"; }
+.flaticon-dairy-products:before { content: "\f10d"; }
+/*
+     FILE ARCHIVED ON 22:12:29 Sep 15, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 11:08:47 Dec 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.568
+  exclusion.robots: 0.068
+  exclusion.robots.policy: 0.056
+  esindex: 0.009
+  cdx.remote: 5.183
+  LoadShardBlock: 143.959 (3)
+  PetaboxLoader3.datanode: 114.43 (4)
+  Locations.resolve: 102.36 (2)
+  load_resource: 110.866
+*/

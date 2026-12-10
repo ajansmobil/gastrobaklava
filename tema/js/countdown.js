@@ -1,0 +1,48 @@
+var _____WB$wombat$assign$function_____=function(name){return (globalThis._wb_wombat && globalThis._wb_wombat.local_init && globalThis._wb_wombat.local_init(name))||globalThis[name];};if(!globalThis.__WB_pmw){globalThis.__WB_pmw=function(obj){this.__WB_source=obj;return this;}}{
+let window = _____WB$wombat$assign$function_____("window");
+let self = _____WB$wombat$assign$function_____("self");
+let document = _____WB$wombat$assign$function_____("document");
+let location = _____WB$wombat$assign$function_____("location");
+let top = _____WB$wombat$assign$function_____("top");
+let parent = _____WB$wombat$assign$function_____("parent");
+let frames = _____WB$wombat$assign$function_____("frames");
+let opener = _____WB$wombat$assign$function_____("opener");
+
+
+
+$('[data-countdown]').each(function () {
+    
+    var $this = $(this),
+        finalDate = $(this).data('countdown');
+    if (!$this.hasClass('countdown-full-format')) {
+        $this.countdown(finalDate, function (event) {
+            $this.html(event.strftime('<span class="countdown-time"><span>%D</span><small>days</small></span> <span class="countdown-time"><span>%H</span><small>hours</small></span> <span class="countdown-time"><span>%M</span><small>minutes</small></span> <span class="countdown-time"><span>%S</span><small>seconds</small></span>'));
+        });
+    } else {
+        $this.countdown(finalDate, function (event) {
+            $this.html(event.strftime('<span class="countdown-time"><span>%D</span><small>days</small></span> <span class="countdown-time"><span>%H</span><small>hours</small></span> <span class="countdown-time"><span>%M</span><small>minutes</small></span> <span class="countdown-time"><span>%S</span><small>seconds</small></span>'));
+        });
+    }
+});
+}
+
+/*
+     FILE ARCHIVED ON 22:12:22 Sep 15, 2024 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 11:09:21 Dec 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  captures_list: 0.481
+  exclusion.robots: 0.044
+  exclusion.robots.policy: 0.034
+  esindex: 0.01
+  cdx.remote: 183.91
+  LoadShardBlock: 243.629 (3)
+  PetaboxLoader3.datanode: 154.421 (4)
+  Locations.resolve: 137.179 (2)
+  load_resource: 154.196
+*/
